@@ -39,7 +39,7 @@ const stats = [
   { n: user.followers, label: 'followers' },
   { n: stars, label: 'stars earned' },
   { n: user.public_repos, label: 'public repos' },
-].filter((s) => s.n !== null);
+].filter((s) => s.n); // لا نعرض أصفاراً (مثل نجوم = 0)
 
 function esc(s) {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -75,6 +75,10 @@ const light = { text: '#1f2328', accent: '#6d4aff', muted: '#57606a', rule: '#d0
 const dark = { text: '#e6edf3', accent: '#a78bfa', muted: '#8b949e', rule: '#30363d' };
 
 mkdirSync('assets', { recursive: true });
+mkdirSync('data', { recursive: true });
 writeFileSync('assets/stats-light.svg', build(light));
 writeFileSync('assets/stats-dark.svg', build(dark));
+const summary = { contributions, mergedPRs, totalPRs, followers: user.followers, stars, repos: user.public_repos, updated: new Date().toISOString().slice(0, 10) };
+// تقرأه gen-hero.mjs و build-readme.mjs — كي لا تُكتب الأرقام يدوياً في README
+writeFileSync('data/stats.json', JSON.stringify(summary, null, 2) + '\n');
 console.log('stats ->', JSON.stringify({ contributions, mergedPRs, totalPRs, followers: user.followers, stars, repos: user.public_repos }));

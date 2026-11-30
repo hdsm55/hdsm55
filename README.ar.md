@@ -1,368 +1,238 @@
-<div align="center">
-
-<p align="center">
-  <a href="./README.md">🇬🇧 English</a> &nbsp;·&nbsp; <b>🇸🇦 العربية</b>
-</p>
+<div dir="rtl">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-  <img src="assets/hero-light.svg" width="100%" alt="حسام الظاهري — مطوّر Full-Stack" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-ar-dark.svg" />
+  <img src="assets/hero-ar-light.svg" width="100%" alt="حسام الظاهري — مهندس Full-Stack يبني منصّات ويب إنتاجية من الطرف إلى الطرف" />
 </picture>
 
-<p>
-  <img src="https://img.shields.io/badge/%2B50-PR%20%D9%85%D8%AF%D9%85%D8%AC%D8%A9-6d4aff?style=flat-square" alt="PRs" />
-  <img src="https://img.shields.io/badge/14-%D9%85%D9%86%D8%AA%D8%AC%20%D8%AD%D9%8A-0ea5e9?style=flat-square" alt="منتجات حية" />
-  <img src="https://img.shields.io/badge/%2B3k-%D9%85%D8%B3%D8%A7%D9%87%D9%85%D8%A9%2F%D8%B3%D9%86%D8%A9-10b981?style=flat-square" alt="مساهمات" />
+<p align="center">
+  <a href="#أعمال-مختارة"><b>الأعمال</b></a> &nbsp;·&nbsp;
+  <a href="#مفتوح-المصدر"><b>مفتوح المصدر</b></a> &nbsp;·&nbsp;
+  <a href="#كيف-أعمل"><b>كيف أعمل</b></a> &nbsp;·&nbsp;
+  <a href="#النشاط"><b>النشاط</b></a> &nbsp;·&nbsp;
+  <a href="#تواصل"><b>تواصل</b></a> &nbsp;·&nbsp;
+  <a href="./README.md"><b>English</b></a>
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84%D8%8C%20%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-6e7781?style=flat-square&logo=googlemaps&logoColor=white" alt="إسطنبول" />
-  <img src="https://img.shields.io/badge/%D8%B9%D8%B1%D8%A8%D9%8A%20%D8%A3%D9%88%D9%84%D8%A7%D9%8B-RTL-0ea5e9?style=flat-square" alt="RTL" />
-</p>
+أبني منصّات ويب إنتاجية من الطرف إلى الطرف: مخطط قاعدة البيانات، والواجهة البرمجية، والشاشة التي يستخدمها
+الناس، وخادم لينكس الذي تعمل عليه. الميزة لا تكتمل حين تُترجَم بلا أخطاء، بل حين تعمل بثبات، وتصمد بعد إعادة
+التشغيل، ويمكن تتبّع أعطالها في الثانية فجراً. معظم ما أبنيه **عربي أولاً** و**مستضاف ذاتياً**.
 
-</div>
+## أعمال مختارة
 
----
-
-## 👋 نبذة
-
-مطوّر **Full-Stack** يبني منصّات ويب إنتاجية من طرف إلى طرف — من مخطط قاعدة البيانات
-وتصميم الـAPI إلى الواجهة التي يستخدمها الناس فعلاً.
-
-عملي يقف عادةً عند تقاطع **هندسة المنتج مع التشغيل**: الميزة لا تنتهي عند الترجمة الناجحة،
-بل عندما تعمل بثبات على سيرفر حقيقي، وتصمد بعد إعادة التشغيل، ويمكن تشخيصها في منتصف الليل.
-أحبّ أن أمتلك هذا المسار كاملاً.
-
-أهتم بثلاثة أشياء:
-
-- **معمارية نظيفة** — حدود تصلح للاستمرار مع نمو المنتج.
-- **بنية مستضافة ذاتياً** — أفضل أن أفهم بنيتي على أن أستأجر صندوقاً أسود.
-- **أدوات المطوّرين** — أدوات صغيرة تُزيل الاحتكاك أفضل من أطر كبيرة تضيفه.
-
-```ts
-const husam = {
-  role: "Full-Stack Developer",
-  frontend: ["TypeScript", "React", "Next.js", "Tailwind"],
-  backend: ["Node.js", "Fastify", "Express", "Python", "FastAPI"],
-  data: ["PostgreSQL/PostGIS", "Redis", "Drizzle", "Prisma"],
-  ops: ["Linux", "Docker", "Caddy/Nginx", "Cloudflare", "CI/CD", "systemd"],
-  mobile: ["Flutter", "React Native / Expo", "Capacitor"],
-  philosophy: "أطلِق صغيراً، أطلِق بثبات، وأبقِه قابلاً للمراقبة.",
-};
-```
-
----
-
-## 🧭 ما أبنيه
-
-**🏗️ منصّات إنتاجية**
-تطبيقات حقيقية ببيانات ومصادقة وحركة مستخدمين حقيقية. من المخطط إلى الـAPI إلى الواجهة،
-بتصميم يجعل الميزة الثانية أرخص من الأولى.
-
-**⚙️ بنية مستضافة ذاتياً**
-سيرفرات لينكس، حاويات، وكلاء عكسيون، خطوط CI/CD وDNS. من المعدن إلى شهادة TLS —
-بما في ذلك النسخ الاحتياطي وتجارب الاستعادة، لا المسار السعيد فقط.
-
-**🧰 أدوات المطوّرين**
-أدوات CLI صغيرة وحادة. بلا اعتماديات وقت التشغيل حين يمكن، وموثّقة افتراضياً، ومملّة عن قصد.
-
-**🌍 منتجات عربية أولاً**
-تجارب RTL كاملة تبدو أصيلة — خطوط صحيحة، خصائص CSS منطقية، وتخطيطات لا تنكسر مع العربية.
-
----
-
-## 🛠️ التقنيات
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,postgres,redis,docker,linux,nginx,cloudflare,git,githubactions&perline=7" alt="التقنيات" />
-
-</div>
-
-| الطبقة | الأدوات |
-|:--|:--|
-| **الواجهة** | TypeScript · React · Next.js · Tailwind · Radix UI |
-| **الخلفية** | Node.js · Fastify · Express · Python · FastAPI |
-| **البيانات** | PostgreSQL · PostGIS · Redis · Drizzle ORM · Prisma |
-| **البنية** | Linux · Docker Compose · Caddy · Nginx · Cloudflare · GitHub Actions |
-| **الموبايل** | Flutter · React Native (Expo) · Capacitor |
-
----
-
-## 🚀 المشروع المميّز
-
-**[gh-streak](https://github.com/hdsm55/gh-streak)** — أداة CLI صغيرة تتعقّب سلسلة إسهاماتك
-على GitHub من **البيانات العامة فقط**. بلا مصادقة، بلا مفاتيح، بلا اعتماديات.
-
-```
-npx gh-streak <username>
-```
-
-`MIT` · `Node >= 18` · `بلا اعتماديات` · `CI على 18/20/22` · [الإصدارات](https://github.com/hdsm55/gh-streak/releases)
-
----
-
-## 🌐 منتجات حيّة
-
-تعمل الآن فعلاً — اضغط أي بطاقة لزيارتها.
+<!-- BEGIN:products -->
+**15 منتجاً يعمل في الإنتاج** — كلٌّ منها صمّمته وبنيته ونشرته وأشغّله بنفسي.
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://serveqr.online"><img src="assets/cards/serveqr.svg" width="100%" alt="ServeQR — serveqr.online" /></a>
 
-### 🍽️ [ServeQR](https://serveqr.online)
+**[ServeQR](https://serveqr.online)** · _تجارة وأسواق_<br />
 الطلب عبر QR لطاولات المطاعم — يمسح الضيف، يطلب، وتصل الطلبات للمطبخ فوراً.
-`serveqr.online`
 
 </td>
 <td width="50%" valign="top">
+<a href="https://rihlak.online"><img src="assets/cards/rihla.svg" width="100%" alt="رحلة — rihlak.online" /></a>
 
-### 🧳 [رحلة](https://rihlak.online)
+**[رحلة](https://rihlak.online)** · _منصّات مجتمعية_<br />
 منصّة سفر اجتماعية — اكتشف أماكن، سجّل رحلات، اجمع شارات، وتابع مسافرين.
-`rihlak.online`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://rukub.primestack.digital"><img src="assets/cards/rukub.svg" width="100%" alt="رُكوب — rukub.primestack.digital" /></a>
 
-### 🚗 [رُكوب](https://rukub.primestack.digital)
+**[رُكوب](https://rukub.primestack.digital)** · _تجارة وأسواق_<br />
 سوق تأجير سيارات متعدد المزوّدين مع دورة تأجير تشغيلية كاملة.
-`rukub.primestack.digital`
 
 </td>
 <td width="50%" valign="top">
+<a href="https://sada.click"><img src="assets/cards/sada.svg" width="100%" alt="صدى — sada.click" /></a>
 
-### 🩺 [عافيتي](https://afiyati.primestack.digital)
-منصّة صحية محلية أولاً — مواعيد، علامات حيوية، زيارات، تشخيصات ووصفات.
-`afiyati.primestack.digital`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🥗 [سلسبيل](https://salsabil.primestack.digital)
-متابعة غذائية بإشراف أخصائية حقيقية — خطط معتمدة ومتابعة أسبوعية.
-`salsabil.primestack.digital`
-
-</td>
-<td width="50%" valign="top">
-
-### 🪑 [أثاثك](https://athathk-ymn.store)
-تجارة أثاث عربية — واجهة متجر، لوحة تحكم، وتطبيق جوال.
-`athathk-ymn.store`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎙️ [صدى](https://sada.click)
+**[صدى](https://sada.click)** · _منتجات ذكاء اصطناعي_<br />
 مساعد تحريري ذكي للبودكاست — تفريغ، تقييم مقاطع، ونقاط جذب.
-`sada.click`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
+<a href="https://masdar.site"><img src="assets/cards/masdar.svg" width="100%" alt="مصدر — masdar.site" /></a>
 
-### 📰 [مصدر](https://masdar.site)
+**[مصدر](https://masdar.site)** · _منتجات ذكاء اصطناعي_<br />
 خط إنتاج فيديو إخباري — جمع، تجميع قصص، وصياغة زوايا وسيناريوهات.
-`masdar.site`
+
+</td>
+<td width="50%" valign="top">
+<a href="https://salsabil.primestack.digital"><img src="assets/cards/sls.svg" width="100%" alt="سلسبيل — salsabil.primestack.digital" /></a>
+
+**[سلسبيل](https://salsabil.primestack.digital)** · _أنظمة تشغيل وSaaS_<br />
+متابعة غذائية بإشراف أخصائية حقيقية — خطط معتمدة ومتابعة أسبوعية.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://athathk-ymn.store"><img src="assets/cards/athathk.svg" width="100%" alt="أثاثك — athathk-ymn.store" /></a>
 
-### 📸 [Wedding Photo Finder](https://camphofin.online)
-يجد الضيف صوره بسيلفي — مطابقة بموافقة صريحة وخصوصية أولاً.
-`camphofin.online`
+**[أثاثك](https://athathk-ymn.store)** · _تجارة وأسواق_<br />
+تجارة أثاث عربية — واجهة متجر، لوحة تحكم، وتطبيق جوال.
 
 </td>
 <td width="50%" valign="top">
+<a href="https://sanadk.online"><img src="assets/cards/agencyos.svg" width="100%" alt="منصّة الوكالة التجارية — sanadk.online" /></a>
 
-### 💼 [منصّة الوكالة التجارية](https://sanadk.online)
+**[منصّة الوكالة التجارية](https://sanadk.online)** · _أنظمة تشغيل وSaaS_<br />
 نواة مالية حتمية مع طبقة ذكاء اصطناعي مساعدة لعمليات الوكالة.
-`sanadk.online`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌱 [غاية](https://ghayah.online)
-بوابة عضوية لمجتمع شبابي — تسجيل عربي وأدوات إدارة.
-`ghayah.online`
-
-</td>
-<td width="50%" valign="top">
-
-### 🔨 [مزاد](https://mzayd.online)
-منصّة مزادات — إعلانات، مزايدة، ووصول عالمي.
-`mzayd.online`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🇹🇷 [TURYED](https://turyed.online)
-المنصّة الرقمية لليمنيين في تركيا — محتوى وخدمات ومجتمع.
-`turyed.online`
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 [تلقائي](https://telegauto.online)
-أتمتة تيليجرام — رسائل مجدولة، إدارة قنوات، وسيناريوهات.
-`telegauto.online`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎯 [Media Agent](https://silatech.online)
-نظام تسويق بالذكاء الاصطناعي — دماغ علامة دائم ومحتوى بمراجعة بشرية.
-`silatech.online`
-
-</td>
-<td width="50%" valign="top">
-
-### 🏢 [Prime Stack](https://primestack.digital)
-موقع شركة هندسة برمجيات — خدمات وأعمال وبوابة عميل.
-`primestack.digital`
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 📞 [تلفوني](https://tilifouni.primestack.digital)
-مساعد شخصي عربي — تذكيرات مجدولة عبر تلغرام والبريد، واجهة ويب عربية RTL، ووكيل صوتي مستضاف ذاتياً.
-`tilifouni.primestack.digital` · المستودع خاص
 
 </td>
 </tr>
 </table>
 
-<sub>**أيضاً على GitHub:** [gh-streak](https://github.com/hdsm55/gh-streak) — أداة سلسلة الإسهامات · [أدوات التصدير](https://github.com/hdsm55) — تعمل في المتصفّح</sub>
+<details>
+<summary><b>منتجات حيّة أخرى (9)</b></summary>
 
----
+**تجارة وأسواق**
 
-## 💡 أفكار أستكشفها
+- 🔨 [مزاد](https://mzayd.online) — منصّة مزادات — إعلانات، مزايدة، ووصول عالمي.
 
-أدوات صغيرة أودّ بناءها أو رؤيتها مبنية — دفتر مشاكل تستحق الحل:
+**أنظمة تشغيل وSaaS**
 
-- **طبيب النشر** — يفحص سيرفراً ويشرح *لماذا* فشل النشر بلغة مفهومة، قبل أن تبدأ التخمين.
-- **فرق المخططات** — يقارن مخططي قاعدة بيانات وينتج خطة ترحيل مقروءة مع أعلام خطر:
-  أقفال، إعادة كتابة جداول، فقدان بيانات محتمل.
-- **مدقّق البيئة** — يفحص مشروعاً بحثاً عن متغيّرات بيئة ناقصة أو غير مستخدمة أو مكرّرة.
-- **مراقب عقود API** — يكشف التغييرات الكاسرة بين إصدارات الـAPI ويولّد سجل تغييرات للمستهلكين.
-- **أنماط واجهات عربية** — مرجع لتخطيط RTL والخطوط والنماذج التي تتصرّف صحيحاً في منتجات حقيقية.
-- **كتاب الاستضافة الذاتية** — وصفات جاهزة للنسخ لتشغيل تطبيقات حقيقية على سيرفر لينكس واحد:
-  TLS، نسخ احتياطي، سجلات، إعادة تشغيل، ترقيات.
-- **تجربة الاستعادة** — أداة تُثبت أن نسخك الاحتياطية تُستعاد فعلاً، بدل افتراض ذلك.
-- **من السجل إلى الحكاية** — تحويل سجلات الإنتاج المزعجة إلى شرح بشري قصير لما انكسر.
+- 🩺 [عافيتي](https://afiyati.primestack.digital) — منصّة صحية محلية أولاً — مواعيد، علامات حيوية، زيارات، تشخيصات ووصفات.
 
----
+**منتجات ذكاء اصطناعي**
 
-## 📈 النشاط الأخير
+- 📸 [Wedding Photo Finder](https://camphofin.online) — يجد الضيف صوره بسيلفي — مطابقة بموافقة صريحة وخصوصية أولاً.
+- 🎯 [Media Agent](https://silatech.online) — نظام تسويق بالذكاء الاصطناعي — دماغ علامة دائم ومحتوى بمراجعة بشرية.
 
-<div align="center">
+**منصّات مجتمعية**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg" />
-  <img src="assets/activity-light.svg" alt="نشاط المساهمات — آخر 12 أسبوعاً" />
-</picture>
+- 🌱 [غاية](https://ghayah.online) — بوابة عضوية لمجتمع شبابي — تسجيل عربي وأدوات إدارة.
+- 🇹🇷 [TURYED](https://turyed.online) — المنصّة الرقمية لليمنيين في تركيا — محتوى وخدمات ومجتمع.
 
-</div>
+**أتمتة ومساعدات**
 
-كل مربّع هو يوم أنجزت فيه شيئاً — يُحدَّث من GitHub تلقائياً.
+- 🤖 [تلقائي](https://telegauto.online) — أتمتة تيليجرام — رسائل مجدولة، إدارة قنوات، وسيناريوهات.
+- 📞 تلفوني · <sub>نسخة تجريبية خاصة</sub> — مساعد شخصي عربي — تذكيرات عبر تلغرام والبريد، واجهة ويب RTL، ووكيل صوتي مستضاف ذاتياً.
 
----
+**الشركة**
 
-## 📊 بالأرقام
+- 🏢 [Prime Stack](https://primestack.digital) — شركة هندسة برمجيات — خدمات، أعمال، وبوابة عملاء.
 
-<div align="center">
+</details>
+<!-- END:products -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
-  <img src="assets/stats-light.svg" width="100%" alt="إحصاءات GitHub" />
-</picture>
+## مفتوح المصدر
 
-</div>
+<a href="https://github.com/hdsm55/gh-streak">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/gh-streak-dark.svg" />
+    <img src="assets/gh-streak-light.svg" width="100%" alt="gh-streak — تتبّع سلسلة مساهماتك على GitHub من البيانات العامة فقط" />
+  </picture>
+</a>
 
-<div align="center">
+أداة سطر أوامر صغيرة تتتبّع سلسلة مساهماتك على GitHub من البيانات العامة فقط. بلا رمز وصول، بلا إعدادات، بلا
+اعتماديات. [المصدر](https://github.com/hdsm55/gh-streak) · [الإصدارات](https://github.com/hdsm55/gh-streak/releases) ·
+[اقتراحاتك مرحَّب بها](https://github.com/hdsm55/gh-streak/issues)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/mix-dark.svg" />
-  <img src="assets/mix-light.svg" alt="كيف أساهم" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg" />
-  <img src="assets/langs-light.svg" alt="توزيع اللغات" />
-</picture>
+## كيف أعمل
 
-</div>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/months-dark.svg" />
-  <img src="assets/months-light.svg" alt="الإنتاج الشهري" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/rhythm-dark.svg" />
-  <img src="assets/rhythm-light.svg" alt="إيقاع الأسبوع" />
-</picture>
-
-</div>
-
-<sub>مولّدة من بيانات GitHub الحقيقية — بما فيها العمل الخاص — وتُحدَّث تلقائياً كل يوم.</sub>
-
----
-
-## 🧠 مبادئ
-
-> **أطلِق صغيراً.** التغييرات الصغيرة أأمن وأسهل مراجعة وتراجعاً.
->
-> **أطلِق بثبات.** إن لم يكن قابلاً للمراقبة والاختبار، فهو غير منجز.
->
-> **امتلك البنية.** فهم المسار كاملاً يجعل النظام كله أفضل.
->
-> **أثبِت ذلك.** الادّعاء ليس نتيجة — شغّله وقِسه وأظهر المخرج.
-
----
-
-## 🔭 حالياً
-
-<p>
-  <img src="https://img.shields.io/badge/%E2%9C%93-%D8%A3%D8%AF%D9%88%D8%A7%D8%AA%20%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9%20%D8%A7%D9%84%D9%85%D8%B5%D8%AF%D8%B1-6d4aff?style=flat-square" alt="أدوات" />
-  <img src="https://img.shields.io/badge/%E2%9C%93-%D8%A7%D8%B3%D8%AA%D8%B6%D8%A7%D9%81%D8%A9%20%D8%B0%D8%A7%D8%AA%D9%8A%D8%A9-0ea5e9?style=flat-square" alt="استضافة" />
-  <img src="https://img.shields.io/badge/%E2%9C%93-%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA%20%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-10b981?style=flat-square" alt="RTL" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,python,postgres,redis,docker,linux,nginx,cloudflare,githubactions&perline=12" alt="TypeScript, React, Next.js, Node.js, Python, PostgreSQL, Redis, Docker, Linux, Nginx, Cloudflare, GitHub Actions" />
 </p>
 
-- أبني **أدوات مطوّرين مفتوحة المصدر** تحلّ مشاكل أصادفها بنفسي.
-- أتعمّق في **البنية المستضافة ذاتياً**: نسخ احتياطي تُستعاد، ونشر يمكن التراجع عنه.
-- أكتب **واجهات عربية أولاً** مصمّمة للغة، لا مترجمة إليها.
+<div dir="ltr">
 
----
-
-<div align="center">
-
-### 🤝 لنبقَ على تواصل
-
-<a href="https://github.com/hdsm55"><img src="https://img.shields.io/badge/GitHub-hdsm55-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://github.com/hdsm55/gh-streak"><img src="https://img.shields.io/badge/gh--streak-CLI-6d4aff?style=for-the-badge&logo=gnubash&logoColor=white" alt="gh-streak" /></a>
+```ts
+const husam = {
+  builds:   ["production platforms", "self-hosted infrastructure", "developer tooling", "Arabic-first UIs"],
+  frontend: ["TypeScript", "React", "Next.js", "Tailwind", "Radix UI"],
+  backend:  ["Node.js", "Fastify", "Express", "Python", "FastAPI"],
+  data:     ["PostgreSQL", "PostGIS", "Redis", "Drizzle", "Prisma"],
+  ops:      ["Linux", "Docker Compose", "Caddy", "Nginx", "Cloudflare", "GitHub Actions", "systemd"],
+  mobile:   ["Flutter", "React Native (Expo)", "Capacitor"],
+};
+```
 
 </div>
 
-<div align="center">
+| المبدأ | معناه عملياً |
+|:--|:--|
+| **انشر صغيراً** | التغييرات الصغيرة قابلة للمراجعة والتراجع. كل نشر له طريق رجوع. |
+| **انشر موثوقاً** | ما لا يُراقَب ولا يُختبَر لم يكتمل. النسخ الاحتياطية تُثبَت بتجارب استعادة فعلية. |
+| **امتلك المنظومة** | من مخطط البيانات إلى شهادة TLS. فهم المسار كاملاً يحسّن كل طبقة فيه. |
+| **أثبِت ذلك** | الادعاء ليس نتيجة. شغّله، قِسه، واعرض المخرجات. |
+| **العربية أولاً** | الاتجاه من اليمين مصمَّم من اليوم الأول: CSS منطقي، طباعة عربية حقيقية، تخطيطات لا تنكسر. |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
-  <img src="assets/footer-light.svg" width="100%" alt="footer" />
-</picture>
+## النشاط
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg" />
+    <img src="assets/activity-light.svg" alt="نشاط المساهمات خلال آخر 12 أسبوعاً" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
+    <img src="assets/stats-light.svg" width="100%" alt="إحصاءات GitHub" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mix-dark.svg" />
+    <img src="assets/mix-light.svg" alt="كيف أساهم" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg" />
+    <img src="assets/langs-light.svg" alt="توزيع اللغات" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/months-dark.svg" />
+    <img src="assets/months-light.svg" alt="الإنتاج الشهري" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/rhythm-dark.svg" />
+    <img src="assets/rhythm-light.svg" alt="الإيقاع الأسبوعي" />
+  </picture>
+</p>
+
+<sub>مبنية من بياناتي على GitHub (معظم عملي في مستودعات خاصة)، وتُعاد توليدها يومياً عبر
+<a href=".github/workflows/stats.yml">GitHub Action</a>. بلا خدمات إحصاء خارجية.</sub>
+
+## الآن وما بعده
+
+- أبني **أدوات مطوّرين مفتوحة المصدر** لمشكلات أصادفها بنفسي باستمرار.
+- أقوّي **البنية المستضافة ذاتياً**: نسخ احتياطية تُستعاد فعلاً، ونشرات يمكن التراجع عنها.
+- أصمّم **واجهات عربية أولاً** تبدو مصنوعة للغة، لا مترجَمة إليها.
+
+<details>
+<summary><b>أفكار أستكشفها</b></summary>
+
+- **طبيب النشر**: يفحص الخادم ويشرح *لماذا* فشل النشر بلغة واضحة.
+- **مقارنة المخططات**: يقارن مخططين وينتج خطة هجرة مقروءة مع تنبيهات المخاطر (أقفال، إعادة كتابة، فقدان بيانات).
+- **مدقّق المتغيرات**: يكتشف متغيرات البيئة الناقصة أو غير المستخدمة أو المكررة عبر الكود وCI وإعدادات النشر.
+- **مراقب عقود API**: يكتشف التغييرات الكاسرة بين إصدارات الواجهة البرمجية ويصوغ سجل التغييرات للمستهلكين.
+- **أنماط الواجهات العربية**: مرجع لأنماط التخطيط والطباعة والنماذج من اليمين لليسار التي تصمد في المنتجات الحقيقية.
+- **دليل الاستضافة الذاتية**: وصفات جاهزة لتشغيل تطبيقات حقيقية على خادم لينكس واحد: TLS، نسخ احتياطي، سجلات، ترقيات.
+- **تجربة الاستعادة**: تُثبت أن نسخك الاحتياطية تُستعاد فعلاً بدل افتراض ذلك.
+- **من السجل إلى القصة**: يحوّل سجلات الإنتاج المزدحمة إلى شرح قصير مفهوم لما تعطّل.
+
+</details>
+
+## تواصل
+
+لديك منتج تريد بناءه أو منصّة تحتاج إصلاحاً؟ أعمل عبر **Prime Stack**، استوديو البرمجيات الخاص بي.
+
+<p>
+  <a href="https://primestack.digital/contact"><img src="https://img.shields.io/badge/Start%20a%20project-primestack.digital-6d4aff?style=for-the-badge" alt="ابدأ مشروعاً عبر primestack.digital" /></a>
+  <a href="https://github.com/hdsm55"><img src="https://img.shields.io/badge/GitHub-hdsm55-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub @hdsm55" /></a>
+</p>
 
 </div>

@@ -1,481 +1,235 @@
-<div align="center">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-  <img src="assets/hero-light.svg" width="100%" alt="Husam Al-Dhaheri — Full-Stack Developer" />
+  <img src="assets/hero-light.svg" width="100%" alt="Husam Al-Dhaheri — full-stack engineer building production web platforms end-to-end" />
 </picture>
-
-<a href="https://github.com/hdsm55">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=6D4AFF&center=true&vCenter=true&width=620&lines=I+build+production+web+platforms+end-to-end;From+schema+and+API+to+the+pixel+users+touch;Self-hosted+infrastructure+%26+developer+tooling;Arabic-first+products%2C+built+to+scale" alt="typing" />
-</a>
-
-<p>
-  <img src="https://img.shields.io/badge/50%2B-merged%20PRs-6d4aff?style=flat-square" alt="Merged PRs" />
-  <img src="https://img.shields.io/badge/14-live%20products-0ea5e9?style=flat-square" alt="Live products" />
-  <img src="https://img.shields.io/badge/3k%2B-contributions%2Fyear-10b981?style=flat-square" alt="Contributions" />
-  <img src="https://komarev.com/ghpvc/?username=hdsm55&style=flat-square&color=8b5cf6&label=views" alt="Profile views" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Istanbul,%20Turkey-6e7781?style=flat-square&logo=googlemaps&logoColor=white" alt="Istanbul" />
-  <img src="https://img.shields.io/badge/Arabic--first-RTL-0ea5e9?style=flat-square" alt="RTL" />
-  <img src="https://img.shields.io/badge/Open%20Source-MIT-10b981?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="Open Source" />
-</p>
-
-</div>
-
-<div align="center">
-
-<a href="#-about"><img src="https://img.shields.io/badge/About-8b5cf6?style=flat-square" alt="About" /></a>
-<a href="#-what-i-build"><img src="https://img.shields.io/badge/What%20I%20Build-0ea5e9?style=flat-square" alt="What I Build" /></a>
-<a href="#-tech-stack"><img src="https://img.shields.io/badge/Tech%20Stack-10b981?style=flat-square" alt="Tech Stack" /></a>
-<a href="#-live-products"><img src="https://img.shields.io/badge/Live%20Products-f59e0b?style=flat-square" alt="Live Products" /></a>
-<a href="#-by-the-numbers"><img src="https://img.shields.io/badge/Stats-ec4899?style=flat-square" alt="Stats" /></a>
-<a href="#-principles"><img src="https://img.shields.io/badge/Principles-6e7781?style=flat-square" alt="Principles" /></a>
-
-</div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/English-6d4aff?style=for-the-badge" alt="English" />
-  <a href="./README.ar.md"><img src="https://img.shields.io/badge/%F0%9F%87%B8%F0%9F%87%A6_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-0ea5e9?style=for-the-badge" alt="العربية" /></a>
+  <a href="#selected-work"><b>Work</b></a> &nbsp;·&nbsp;
+  <a href="#open-source"><b>Open source</b></a> &nbsp;·&nbsp;
+  <a href="#how-i-work"><b>How I work</b></a> &nbsp;·&nbsp;
+  <a href="#activity"><b>Activity</b></a> &nbsp;·&nbsp;
+  <a href="#contact"><b>Contact</b></a> &nbsp;·&nbsp;
+  <a href="./README.ar.md"><b>العربية</b></a>
 </p>
 
+I ship production web platforms end-to-end: database schema, API, the interface people use, and the
+Linux server it runs on. A feature isn't done when it compiles. It's done when it runs reliably, survives
+a restart and can be debugged at 2 AM. Most of what I build is **Arabic-first** and **self-hosted**.
 
-<div align="center">
+## Selected work
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
-  <img src="assets/divider.svg" width="100%" alt="" />
-</picture>
-
-</div>
-
-## 👋 About
-
-I'm a **full-stack developer** who ships production web platforms end-to-end — from the
-database schema and API design to the interface users actually touch.
-
-My work tends to sit where **product engineering meets operations**: a feature isn't done
-when it compiles, it's done when it runs reliably on a real server, survives a restart,
-and can be debugged at 2 AM. I like owning that whole path.
-
-I care about three things:
-
-- **Clean architecture** — boundaries that hold up as the product grows.
-- **Self-hosted infrastructure** — I'd rather understand my stack than rent a black box.
-- **Developer tooling** — small tools that remove friction beat big frameworks that add it.
-
-```ts
-const husam = {
-  role: "Full-Stack Developer",
-  frontend: ["TypeScript", "React", "Next.js", "Tailwind"],
-  backend: ["Node.js", "Fastify", "Express", "Python", "FastAPI"],
-  data: ["PostgreSQL/PostGIS", "Redis", "Drizzle", "Prisma"],
-  ops: ["Linux", "Docker", "Caddy/Nginx", "Cloudflare", "CI/CD", "systemd"],
-  mobile: ["Flutter", "React Native / Expo", "Capacitor"],
-  philosophy: "Ship small, ship reliable, keep it observable.",
-};
-```
-
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
-  <img src="assets/divider.svg" width="100%" alt="" />
-</picture>
-
-</div>
-
-## 🧭 What I Build
-
-**🏗️ Production platforms**
-Real applications with real data, real authentication and real traffic. Schema → API → UI,
-designed so the second feature is cheaper than the first.
-
-**⚙️ Self-hosted infrastructure**
-Linux servers, containers, reverse proxies, CI/CD pipelines and DNS. From the metal to the
-TLS certificate — including backups and restore drills, not just the happy path.
-
-**🧰 Developer tooling**
-Small, sharp CLIs and automations. Zero runtime dependencies when possible, documented by
-default, and boring on purpose.
-
-**🌍 Arabic-first products**
-Full RTL experiences that feel native — proper typography, logical CSS properties, and
-layouts that don't break when the language is Arabic.
-
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
-  <img src="assets/divider.svg" width="100%" alt="" />
-</picture>
-
-</div>
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,postgres,redis,docker,linux,nginx,cloudflare,git,githubactions&perline=7" alt="Tech Stack" />
-
-</div>
-
-| Layer | Tools |
-|:--|:--|
-| **Frontend** | TypeScript · React · Next.js · Tailwind · Radix UI |
-| **Backend** | Node.js · Fastify · Express · Python · FastAPI |
-| **Data** | PostgreSQL · PostGIS · Redis · Drizzle ORM · Prisma |
-| **Infra** | Linux · Docker Compose · Caddy · Nginx · Cloudflare · GitHub Actions |
-| **Mobile** | Flutter · React Native (Expo) · Capacitor |
-
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
-  <img src="assets/divider.svg" width="100%" alt="" />
-</picture>
-
-</div>
-
-## 🚀 Featured Project
-
-**[gh-streak](https://github.com/hdsm55/gh-streak)** — a tiny CLI that tracks your GitHub
-contribution streak using **public data only**. No auth, no keys, no dependencies.
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=hdsm55&repo=gh-streak&bg_color=0D1117&title_color=A78BFA&text_color=E6EDF3&icon_color=38BDF8&hide_border=true&border_radius=10" />
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hdsm55&repo=gh-streak&bg_color=FFFFFF&title_color=6D4AFF&text_color=57606A&icon_color=0EA5E9&hide_border=true&border_radius=10" alt="gh-streak" />
-</picture>
-
-```bash
-npx gh-streak <username>
-```
-
-</div>
-
-`MIT` · `Node >= 18` · `zero deps` · `CI on 18/20/22` · [releases](https://github.com/hdsm55/gh-streak/releases)
-
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
-  <img src="assets/divider.svg" width="100%" alt="" />
-</picture>
-
-</div>
-
-## 🌐 Live Products
-
-Real, shipped, and online right now — click any card to visit.
+<!-- BEGIN:products -->
+**15 products live in production** — each one designed, built, deployed and operated by me.
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://serveqr.online"><img src="assets/cards/serveqr.svg" width="100%" alt="ServeQR — serveqr.online" /></a>
 
-### 🍽️ [ServeQR](https://serveqr.online)
+**[ServeQR](https://serveqr.online)** · _Commerce & marketplaces_<br />
 Table-QR ordering for restaurants — guests scan, order, and requests hit the kitchen instantly.
-`serveqr.online`
 
 </td>
 <td width="50%" valign="top">
+<a href="https://rihlak.online"><img src="assets/cards/rihla.svg" width="100%" alt="Rihla — rihlak.online" /></a>
 
-### 🧳 [Rihla](https://rihlak.online)
+**[Rihla](https://rihlak.online)** · _Community platforms_<br />
 Social travel platform — discover places, log trips, collect badges, follow travellers.
-`rihlak.online`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://rukub.primestack.digital"><img src="assets/cards/rukub.svg" width="100%" alt="RUKUB — rukub.primestack.digital" /></a>
 
-### 🚗 [RUKUB](https://rukub.primestack.digital)
+**[RUKUB](https://rukub.primestack.digital)** · _Commerce & marketplaces_<br />
 Multi-supplier car rental marketplace plus the full rental-operations lifecycle.
-`rukub.primestack.digital`
 
 </td>
 <td width="50%" valign="top">
+<a href="https://sada.click"><img src="assets/cards/sada.svg" width="100%" alt="SADA — sada.click" /></a>
 
-### 🩺 [Aafiyati](https://afiyati.primestack.digital)
-Local-first clinical platform — appointments, vitals, visits, diagnoses, prescriptions.
-`afiyati.primestack.digital`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🥗 [SLS Nutrition](https://salsabil.primestack.digital)
-Personal nutrition coaching with a real dietitian — approved plans and weekly follow-up.
-`salsabil.primestack.digital`
-
-</td>
-<td width="50%" valign="top">
-
-### 🪑 [Athathk](https://athathk-ymn.store)
-Arabic furniture commerce — storefront, admin dashboard and native mobile app.
-`athathk-ymn.store`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎙️ [SADA](https://sada.click)
+**[SADA](https://sada.click)** · _AI products_<br />
 AI podcast editor's assistant — transcripts, segment scoring, clip-worthy moments.
-`sada.click`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
+<a href="https://masdar.site"><img src="assets/cards/masdar.svg" width="100%" alt="Masdar — masdar.site" /></a>
 
-### 📰 [Masdar](https://masdar.site)
+**[Masdar](https://masdar.site)** · _AI products_<br />
 News-to-video production pipeline — collect, cluster, draft angles and scripts.
-`masdar.site`
+
+</td>
+<td width="50%" valign="top">
+<a href="https://salsabil.primestack.digital"><img src="assets/cards/sls.svg" width="100%" alt="SLS Nutrition — salsabil.primestack.digital" /></a>
+
+**[SLS Nutrition](https://salsabil.primestack.digital)** · _SaaS & operations_<br />
+Personal nutrition coaching with a real dietitian — approved plans and weekly follow-up.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://athathk-ymn.store"><img src="assets/cards/athathk.svg" width="100%" alt="Athathk — athathk-ymn.store" /></a>
 
-### 📸 [Wedding Photo Finder](https://camphofin.online)
-Guests find their photos with a selfie — consent-based, privacy-first matching.
-`camphofin.online`
+**[Athathk](https://athathk-ymn.store)** · _Commerce & marketplaces_<br />
+Arabic furniture commerce — storefront, admin dashboard and native mobile app.
 
 </td>
 <td width="50%" valign="top">
+<a href="https://sanadk.online"><img src="assets/cards/agencyos.svg" width="100%" alt="Commercial Agency OS — sanadk.online" /></a>
 
-### 💼 [Commercial Agency OS](https://sanadk.online)
+**[Commercial Agency OS](https://sanadk.online)** · _SaaS & operations_<br />
 Deterministic financial core plus a controlled AI layer for agency operations.
-`sanadk.online`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌱 [Ghaya](https://ghayah.online)
-Youth community membership portal — Arabic-first registration and admin tools.
-`ghayah.online`
-
-</td>
-<td width="50%" valign="top">
-
-### 🔨 [Mazadi](https://mzayd.online)
-Auction platform — listings, bidding and global reach.
-`mzayd.online`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🇹🇷 [TURYED](https://turyed.online)
-Digital platform for Yemenis in Turkey — content, services and community.
-`turyed.online`
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 [Telegauto](https://telegauto.online)
-Telegram automation — scheduled messages, channel management and automation.
-`telegauto.online`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎯 [Media Agent](https://silatech.online)
-AI marketing operating system — persistent brand brain, on-brand content, human approval.
-`silatech.online`
-
-</td>
-<td width="50%" valign="top">
-
-### 🏢 [Prime Stack](https://primestack.digital)
-Software engineering company site — services, work and client portal.
-`primestack.digital`
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 📞 [Tilifouni](https://tilifouni.primestack.digital)
-Arabic-first personal assistant — scheduled reminders over Telegram & email, an RTL web UI, and a self-hosted voice agent.
-`tilifouni.primestack.digital` · private source
 
 </td>
 </tr>
 </table>
 
-<sub>**Also on GitHub:** [gh-streak](https://github.com/hdsm55/gh-streak) — contribution streak CLI · [Export toolkit](https://github.com/hdsm55) — browser-only export tools</sub>
+<details>
+<summary><b>More live products (9)</b></summary>
 
+**Commerce & marketplaces**
 
-<div align="center">
+- 🔨 [Mazadi](https://mzayd.online) — Auction platform — listings, bidding and global reach.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
-  <img src="assets/divider.svg" width="100%" alt="" />
-</picture>
+**SaaS & operations**
 
-</div>
+- 🩺 [Aafiyati](https://afiyati.primestack.digital) — Local-first clinical platform — appointments, vitals, visits, diagnoses, prescriptions.
 
-## 💡 Ideas I'm Exploring
+**AI products**
 
-Small, useful tools I'd like to build or see built — a running notebook of problems worth solving:
+- 📸 [Wedding Photo Finder](https://camphofin.online) — Guests find their photos with a selfie — consent-based, privacy-first matching.
+- 🎯 [Media Agent](https://silatech.online) — AI marketing operating system — persistent brand brain, on-brand content, human approval.
 
-- **Deploy doctor** — inspect a server and explain *why* a deploy failed, in plain language,
-  before you start guessing.
-- **Schema diff** — compare two database schemas and produce a readable migration plan with
-  risk flags: locks, table rewrites, potential data loss.
-- **Env auditor** — scan a project for missing, unused or duplicated environment variables
-  across code, CI and deployment config.
-- **API contract watcher** — detect breaking changes between API versions and generate a
-  consumer-facing changelog automatically.
-- **Arabic-first UI patterns** — a reference collection of RTL layout, typography and form
-  patterns that behave correctly in real products.
-- **Self-host cookbook** — opinionated, copy-paste recipes for running real apps on a single
-  Linux box: TLS, backups, logs, restarts, upgrades.
-- **Restore drill** — a tool that proves your backups actually restore, instead of assuming.
-- **Log-to-story** — turn noisy production logs into a short, human explanation of what broke.
+**Community platforms**
 
+- 🌱 [Ghaya](https://ghayah.online) — Youth community membership portal — Arabic-first registration and admin tools.
+- 🇹🇷 [TURYED](https://turyed.online) — Digital platform for Yemenis in Turkey — content, services and community.
 
-<div align="center">
+**Automation & assistants**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
-  <img src="assets/divider.svg" width="100%" alt="" />
-</picture>
+- 🤖 [Telegauto](https://telegauto.online) — Telegram automation — scheduled messages, channel management and flows.
+- 📞 Tilifouni · <sub>private beta</sub> — Arabic-first personal assistant — reminders over Telegram & email, RTL web UI, self-hosted voice agent.
 
-</div>
+**Company**
 
-## 📈 Recent Activity
+- 🏢 [Prime Stack](https://primestack.digital) — Software engineering company — services, work and client portal.
 
-<div align="center">
+</details>
+<!-- END:products -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg" />
-  <img src="assets/activity-light.svg" alt="Contribution activity — last 12 weeks" />
-</picture>
+## Open source
 
-</div>
+<a href="https://github.com/hdsm55/gh-streak">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/gh-streak-dark.svg" />
+    <img src="assets/gh-streak-light.svg" width="100%" alt="gh-streak — track your GitHub contribution streak from public data only" />
+  </picture>
+</a>
 
-Every square is a day I shipped something — refreshed from GitHub automatically.
+A tiny CLI that tracks your GitHub contribution streak using public data only. No token,
+no config, no dependencies. [Source](https://github.com/hdsm55/gh-streak) · [Releases](https://github.com/hdsm55/gh-streak/releases) ·
+[Issues welcome](https://github.com/hdsm55/gh-streak/issues)
 
+## How I work
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
-  <img src="assets/divider.svg" width="100%" alt="" />
-</picture>
-
-</div>
-
-## 📊 By the Numbers
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
-  <img src="assets/stats-light.svg" width="100%" alt="GitHub statistics" />
-</picture>
-
-</div>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/mix-dark.svg" />
-  <img src="assets/mix-light.svg" alt="How I contribute" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg" />
-  <img src="assets/langs-light.svg" alt="Language mix" />
-</picture>
-
-</div>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/months-dark.svg" />
-  <img src="assets/months-light.svg" alt="Monthly output" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/rhythm-dark.svg" />
-  <img src="assets/rhythm-light.svg" alt="Weekly rhythm" />
-</picture>
-
-</div>
-
-<sub>Generated from my real GitHub data — including private work — and refreshed automatically every day.</sub>
-
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
-  <img src="assets/divider.svg" width="100%" alt="" />
-</picture>
-
-</div>
-
-## 🧠 Principles
-
-> **Ship small.** Smaller changes are safer, reviewable, and reversible.
->
-> **Ship reliable.** If it isn't observable and tested, it isn't done.
->
-> **Own the stack.** Understanding the whole path makes the whole system better.
->
-> **Prove it.** A claim is not a result — run it, measure it, show the output.
-
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
-  <img src="assets/divider.svg" width="100%" alt="" />
-</picture>
-
-</div>
-
-## 🔭 Currently
-
-<p>
-  <img src="https://img.shields.io/badge/%E2%9C%93-Building%20open--source%20dev%20tools-6d4aff?style=flat-square" alt="Building" />
-  <img src="https://img.shields.io/badge/%E2%9C%93-Self--hosted%20infrastructure-0ea5e9?style=flat-square" alt="Infra" />
-  <img src="https://img.shields.io/badge/%E2%9C%93-Arabic--first%20interfaces-10b981?style=flat-square" alt="RTL" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,python,postgres,redis,docker,linux,nginx,cloudflare,githubactions&perline=12" alt="TypeScript, React, Next.js, Node.js, Python, PostgreSQL, Redis, Docker, Linux, Nginx, Cloudflare, GitHub Actions" />
 </p>
 
-- Building **open-source developer tools** that solve problems I hit myself.
-- Deepening **self-hosted infrastructure**: backups that restore, deploys that roll back.
-- Writing **Arabic-first interfaces** that feel designed for the language, not translated into it.
+```ts
+const husam = {
+  builds:   ["production platforms", "self-hosted infrastructure", "developer tooling", "Arabic-first UIs"],
+  frontend: ["TypeScript", "React", "Next.js", "Tailwind", "Radix UI"],
+  backend:  ["Node.js", "Fastify", "Express", "Python", "FastAPI"],
+  data:     ["PostgreSQL", "PostGIS", "Redis", "Drizzle", "Prisma"],
+  ops:      ["Linux", "Docker Compose", "Caddy", "Nginx", "Cloudflare", "GitHub Actions", "systemd"],
+  mobile:   ["Flutter", "React Native (Expo)", "Capacitor"],
+};
+```
 
----
+| Principle | What it means in practice |
+|:--|:--|
+| **Ship small** | Small changes are reviewable and reversible. Every deploy has a rollback. |
+| **Ship reliable** | If it isn't observable and tested, it isn't done. Backups are proven by restore drills. |
+| **Own the stack** | From the schema to the TLS certificate. Understanding the whole path makes every layer better. |
+| **Prove it** | A claim isn't a result. Run it, measure it, show the output. |
+| **Arabic-first** | RTL designed in from day one: logical CSS, real Arabic typography, layouts that don't break. |
 
-<div align="center">
+## Activity
 
-### 🤝 Let's connect
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg" />
+    <img src="assets/activity-light.svg" alt="Contribution activity over the last 12 weeks" />
+  </picture>
+</p>
 
-<a href="https://github.com/hdsm55"><img src="https://img.shields.io/badge/GitHub-hdsm55-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://github.com/hdsm55/gh-streak"><img src="https://img.shields.io/badge/gh--streak-CLI-6d4aff?style=for-the-badge&logo=gnubash&logoColor=white" alt="gh-streak" /></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
+    <img src="assets/stats-light.svg" width="100%" alt="GitHub statistics" />
+  </picture>
+</p>
 
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mix-dark.svg" />
+    <img src="assets/mix-light.svg" alt="How I contribute" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg" />
+    <img src="assets/langs-light.svg" alt="Language mix" />
+  </picture>
+</p>
 
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/months-dark.svg" />
+    <img src="assets/months-light.svg" alt="Monthly output" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/rhythm-dark.svg" />
+    <img src="assets/rhythm-light.svg" alt="Weekly rhythm" />
+  </picture>
+</p>
+
+<sub>Built from my GitHub data (most of my work lives in private repositories) and regenerated daily by
+<a href=".github/workflows/stats.yml">a GitHub Action</a>. No third-party stats services.</sub>
+
+## Now and next
+
+- Building **open-source developer tools** for problems I keep hitting myself.
+- Hardening **self-hosted infrastructure**: backups that restore, deploys that roll back.
+- Designing **Arabic-first interfaces** that feel made for the language, not translated into it.
+
+<details>
+<summary><b>Ideas I'm exploring</b></summary>
+
+- **Deploy doctor**: inspect a server and explain *why* a deploy failed, in plain language.
+- **Schema diff**: compare two schemas and produce a readable migration plan with risk flags (locks, rewrites, data loss).
+- **Env auditor**: find missing, unused or duplicated environment variables across code, CI and deploy config.
+- **API contract watcher**: detect breaking changes between API versions and draft the consumer changelog.
+- **Arabic-first UI patterns**: a reference of RTL layout, typography and form patterns that hold up in real products.
+- **Self-host cookbook**: copy-paste recipes for running real apps on one Linux box: TLS, backups, logs, upgrades.
+- **Restore drill**: prove your backups actually restore instead of assuming they do.
+- **Log-to-story**: turn noisy production logs into a short, human explanation of what broke.
+
+</details>
+
+## Contact
+
+Have a product to build or a platform to fix? I work through **Prime Stack**, my software studio.
+
+<p>
+  <a href="https://primestack.digital/contact"><img src="https://img.shields.io/badge/Start%20a%20project-primestack.digital-6d4aff?style=for-the-badge" alt="Start a project at primestack.digital" /></a>
+  <a href="https://github.com/hdsm55"><img src="https://img.shields.io/badge/GitHub-hdsm55-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub @hdsm55" /></a>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
-  <img src="assets/footer-light.svg" width="100%" alt="footer" />
+  <img src="assets/footer-light.svg" width="100%" alt="" />
 </picture>
-
-</div>
