@@ -1,0 +1,287 @@
+{
+  "_doc": "Single source of truth for the product showcase. Edit here, then run: node scripts/build-readme.mjs",
+  "products": [
+    {
+      "id": "serveqr",
+      "emoji": "🍽️",
+      "url": "https://serveqr.online",
+      "category": "commerce",
+      "featured": true,
+      "name": {
+        "en": "ServeQR",
+        "ar": "ServeQR"
+      },
+      "desc": {
+        "en": "Table-QR ordering for restaurants — guests scan, order, and requests hit the kitchen instantly.",
+        "ar": "الطلب عبر QR لطاولات المطاعم — يمسح الضيف، يطلب، وتصل الطلبات للمطبخ فوراً."
+      }
+    },
+    {
+      "id": "rihla",
+      "emoji": "🧳",
+      "url": "https://rihlak.online",
+      "category": "community",
+      "featured": true,
+      "name": {
+        "en": "Rihla",
+        "ar": "رحلة"
+      },
+      "desc": {
+        "en": "Social travel platform — discover places, log trips, collect badges, follow travellers.",
+        "ar": "منصّة سفر اجتماعية — اكتشف أماكن، سجّل رحلات، اجمع شارات، وتابع مسافرين."
+      }
+    },
+    {
+      "id": "rukub",
+      "emoji": "🚗",
+      "url": "https://rukub.primestack.digital",
+      "category": "commerce",
+      "featured": true,
+      "name": {
+        "en": "RUKUB",
+        "ar": "رُكوب"
+      },
+      "desc": {
+        "en": "Multi-supplier car rental marketplace plus the full rental-operations lifecycle.",
+        "ar": "سوق تأجير سيارات متعدد المزوّدين مع دورة تأجير تشغيلية كاملة."
+      }
+    },
+    {
+      "id": "aafiyati",
+      "emoji": "🩺",
+      "url": "https://afiyati.primestack.digital",
+      "category": "saas",
+      "featured": false,
+      "name": {
+        "en": "Aafiyati",
+        "ar": "عافيتي"
+      },
+      "desc": {
+        "en": "Local-first clinical platform — appointments, vitals, visits, diagnoses, prescriptions.",
+        "ar": "منصّة صحية محلية أولاً — مواعيد، علامات حيوية، زيارات، تشخيصات ووصفات."
+      }
+    },
+    {
+      "id": "sada",
+      "emoji": "🎙️",
+      "url": "https://sada.click",
+      "category": "ai",
+      "featured": true,
+      "name": {
+        "en": "SADA",
+        "ar": "صدى"
+      },
+      "desc": {
+        "en": "AI podcast editor's assistant — transcripts, segment scoring, clip-worthy moments.",
+        "ar": "مساعد تحريري ذكي للبودكاست — تفريغ، تقييم مقاطع، ونقاط جذب."
+      }
+    },
+    {
+      "id": "masdar",
+      "emoji": "📰",
+      "url": "https://masdar.site",
+      "category": "ai",
+      "featured": true,
+      "name": {
+        "en": "Masdar",
+        "ar": "مصدر"
+      },
+      "desc": {
+        "en": "News-to-video production pipeline — collect, cluster, draft angles and scripts.",
+        "ar": "خط إنتاج فيديو إخباري — جمع، تجميع قصص، وصياغة زوايا وسيناريوهات."
+      }
+    },
+    {
+      "id": "sls",
+      "emoji": "🥗",
+      "url": "https://salsabil.primestack.digital",
+      "category": "saas",
+      "name": {
+        "en": "SLS Nutrition",
+        "ar": "سلسبيل"
+      },
+      "desc": {
+        "en": "Personal nutrition coaching with a real dietitian — approved plans and weekly follow-up.",
+        "ar": "متابعة غذائية بإشراف أخصائية حقيقية — خطط معتمدة ومتابعة أسبوعية."
+      },
+      "featured": true
+    },
+    {
+      "id": "athathk",
+      "emoji": "🪑",
+      "url": "https://athathk-ymn.store",
+      "category": "commerce",
+      "name": {
+        "en": "Athathk",
+        "ar": "أثاثك"
+      },
+      "desc": {
+        "en": "Arabic furniture commerce — storefront, admin dashboard and native mobile app.",
+        "ar": "تجارة أثاث عربية — واجهة متجر، لوحة تحكم، وتطبيق جوال."
+      },
+      "featured": true
+    },
+    {
+      "id": "photofinder",
+      "emoji": "📸",
+      "url": "https://camphofin.online",
+      "category": "ai",
+      "name": {
+        "en": "Wedding Photo Finder",
+        "ar": "Wedding Photo Finder"
+      },
+      "desc": {
+        "en": "Guests find their photos with a selfie — consent-based, privacy-first matching.",
+        "ar": "يجد الضيف صوره بسيلفي — مطابقة بموافقة صريحة وخصوصية أولاً."
+      },
+      "featured": false
+    },
+    {
+      "id": "agencyos",
+      "emoji": "💼",
+      "url": "https://sanadk.online",
+      "category": "saas",
+      "name": {
+        "en": "Commercial Agency OS",
+        "ar": "منصّة الوكالة التجارية"
+      },
+      "desc": {
+        "en": "Deterministic financial core plus a controlled AI layer for agency operations.",
+        "ar": "نواة مالية حتمية مع طبقة ذكاء اصطناعي مساعدة لعمليات الوكالة."
+      },
+      "featured": true
+    },
+    {
+      "id": "mediaagent",
+      "emoji": "🎯",
+      "url": "https://silatech.online",
+      "category": "ai",
+      "name": {
+        "en": "Media Agent",
+        "ar": "Media Agent"
+      },
+      "desc": {
+        "en": "AI marketing operating system — persistent brand brain, on-brand content, human approval.",
+        "ar": "نظام تسويق بالذكاء الاصطناعي — دماغ علامة دائم ومحتوى بمراجعة بشرية."
+      },
+      "featured": false
+    },
+    {
+      "id": "mazadi",
+      "emoji": "🔨",
+      "url": "https://mzayd.online",
+      "category": "commerce",
+      "name": {
+        "en": "Mazadi",
+        "ar": "مزاد"
+      },
+      "desc": {
+        "en": "Auction platform — listings, bidding and global reach.",
+        "ar": "منصّة مزادات — إعلانات، مزايدة، ووصول عالمي."
+      },
+      "featured": false
+    },
+    {
+      "id": "ghaya",
+      "emoji": "🌱",
+      "url": "https://ghayah.online",
+      "category": "community",
+      "name": {
+        "en": "Ghaya",
+        "ar": "غاية"
+      },
+      "desc": {
+        "en": "Youth community membership portal — Arabic-first registration and admin tools.",
+        "ar": "بوابة عضوية لمجتمع شبابي — تسجيل عربي وأدوات إدارة."
+      },
+      "featured": false
+    },
+    {
+      "id": "turyed",
+      "emoji": "🇹🇷",
+      "url": "https://turyed.online",
+      "category": "community",
+      "name": {
+        "en": "TURYED",
+        "ar": "TURYED"
+      },
+      "desc": {
+        "en": "Digital platform for Yemenis in Turkey — content, services and community.",
+        "ar": "المنصّة الرقمية لليمنيين في تركيا — محتوى وخدمات ومجتمع."
+      },
+      "featured": false
+    },
+    {
+      "id": "telegauto",
+      "emoji": "🤖",
+      "url": "https://telegauto.online",
+      "category": "automation",
+      "name": {
+        "en": "Telegauto",
+        "ar": "تلقائي"
+      },
+      "desc": {
+        "en": "Telegram automation — scheduled messages, channel management and flows.",
+        "ar": "أتمتة تيليجرام — رسائل مجدولة، إدارة قنوات، وسيناريوهات."
+      },
+      "featured": false
+    },
+    {
+      "id": "tilifouni",
+      "emoji": "📞",
+      "url": "https://tilifouni.primestack.digital",
+      "category": "automation",
+      "private": true,
+      "name": {
+        "en": "Tilifouni",
+        "ar": "تلفوني"
+      },
+      "desc": {
+        "en": "Arabic-first personal assistant — reminders over Telegram & email, RTL web UI, self-hosted voice agent.",
+        "ar": "مساعد شخصي عربي — تذكيرات عبر تلغرام والبريد، واجهة ويب RTL، ووكيل صوتي مستضاف ذاتياً."
+      },
+      "featured": false
+    },
+    {
+      "id": "primestack",
+      "emoji": "🏢",
+      "url": "https://primestack.digital",
+      "category": "company",
+      "name": {
+        "en": "Prime Stack",
+        "ar": "Prime Stack"
+      },
+      "desc": {
+        "en": "Software engineering company — services, work and client portal.",
+        "ar": "شركة هندسة برمجيات — خدمات، أعمال، وبوابة عملاء."
+      },
+      "featured": false
+    }
+  ],
+  "categories": {
+    "commerce": {
+      "en": "Commerce & marketplaces",
+      "ar": "تجارة وأسواق"
+    },
+    "saas": {
+      "en": "SaaS & operations",
+      "ar": "أنظمة تشغيل وSaaS"
+    },
+    "ai": {
+      "en": "AI products",
+      "ar": "منتجات ذكاء اصطناعي"
+    },
+    "community": {
+      "en": "Community platforms",
+      "ar": "منصّات مجتمعية"
+    },
+    "automation": {
+      "en": "Automation & assistants",
+      "ar": "أتمتة ومساعدات"
+    },
+    "company": {
+      "en": "Company",
+      "ar": "الشركة"
+    }
+  }
+}
