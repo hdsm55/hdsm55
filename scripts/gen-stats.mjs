@@ -5,7 +5,7 @@
  * التشغيل: node scripts/gen-stats.mjs
  */
 import { execSync } from 'node:child_process';
-import { writeFileSync, mkdirSync } from 'node:fs';
+import { writeFileSync, mkdirSync, readFileSync, existsSync } from 'node:fs';
 
 const USER = 'hdsm55';
 
@@ -20,8 +20,10 @@ function ghSearch(q) {
 const user = gh(`users/${USER}`);
 const repos = gh(`users/${USER}/repos?per_page=100`);
 const stars = repos.reduce((a, r) => a + (r.stargazers_count || 0), 0);
-const mergedPRs = ghSearch(`author:${USER} type:pr is:merged`);
-const totalPRs = ghSearch(`author:${USER} type:pr`);
+// GITHUB_TOKEN في CI لا يرى المستودعات الخاصة؛ عدّادات PR لا تتناقص، فنحتفظ بأعلى قيمة قيست سابقاً
+const prev = existsSync('data/stats.json') ? JSON.parse(readFileSync('data/stats.json', 'utf8')) : {};
+const mergedPRs = Math.max(ghSearch(`author:${USER} type:pr is:merged`), prev.mergedPRs ?? 0);
+const totalPRs = Math.max(ghSearch(`author:${USER} type:pr`), prev.totalPRs ?? 0);
 const issues = ghSearch(`author:${USER} type:issue`);
 
 // مساهمات آخر سنة (GraphQL) — تُتخطّى بهدوء إن لم تتوفر الصلاحية
