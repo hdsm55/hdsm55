@@ -28,7 +28,7 @@ jobs:
           node-version: 22
       - name: Generate SVGs and README blocks
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
         run: |
           node scripts/gen-stats.mjs
           node scripts/gen-activity.mjs
