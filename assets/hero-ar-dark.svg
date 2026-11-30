@@ -64,9 +64,9 @@
   <line x1="64" y1="330" x2="1136" y2="330" stroke="#2a3142"/>
   <line class="sweep" x1="64" y1="330" x2="1136" y2="330" stroke="url(#acc)" stroke-width="2" stroke-dasharray="80 160"/>
   <g direction="rtl">
-    <text x="1128" y="384" text-anchor="start" font-family="'Segoe UI',Inter,system-ui,-apple-system,'Noto Sans Arabic','Noto Sans',sans-serif" font-size="34" font-weight="700" fill="#a78bfa">4,371</text>
+    <text x="1128" y="384" text-anchor="start" font-family="'Segoe UI',Inter,system-ui,-apple-system,'Noto Sans Arabic','Noto Sans',sans-serif" font-size="34" font-weight="700" fill="#a78bfa">4,373</text>
     <text x="1128" y="410" text-anchor="start" font-family="'Segoe UI',Inter,system-ui,-apple-system,'Noto Sans Arabic','Noto Sans',sans-serif" font-size="13" fill="#8b93a3" letter-spacing="0">مساهمة · آخر سنة</text>
-    <text x="770.6666666666666" y="384" text-anchor="start" font-family="'Segoe UI',Inter,system-ui,-apple-system,'Noto Sans Arabic','Noto Sans',sans-serif" font-size="34" font-weight="700" fill="#38bdf8">90</text>
+    <text x="770.6666666666666" y="384" text-anchor="start" font-family="'Segoe UI',Inter,system-ui,-apple-system,'Noto Sans Arabic','Noto Sans',sans-serif" font-size="34" font-weight="700" fill="#38bdf8">4</text>
     <text x="770.6666666666666" y="410" text-anchor="start" font-family="'Segoe UI',Inter,system-ui,-apple-system,'Noto Sans Arabic','Noto Sans',sans-serif" font-size="13" fill="#8b93a3" letter-spacing="0">طلب دمج مقبول</text>
     <text x="413.3333333333333" y="384" text-anchor="start" font-family="'Segoe UI',Inter,system-ui,-apple-system,'Noto Sans Arabic','Noto Sans',sans-serif" font-size="34" font-weight="700" fill="#34d399">15</text>
     <text x="413.3333333333333" y="410" text-anchor="start" font-family="'Segoe UI',Inter,system-ui,-apple-system,'Noto Sans Arabic','Noto Sans',sans-serif" font-size="13" fill="#8b93a3" letter-spacing="0">منتجاً يعمل في الإنتاج</text>
