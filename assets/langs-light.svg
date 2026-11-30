@@ -1,19 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="172" viewBox="0 0 560 172" role="img" aria-label="Language mix">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="94" viewBox="0 0 560 94" role="img" aria-label="Language mix">
   <text x="20" y="28" font-family="'Segoe UI',system-ui,sans-serif" font-size="13" font-weight="600" fill="#1f2328" letter-spacing="1">LANGUAGE MIX</text>
-  <text x="20" y="63" font-family="'Segoe UI',system-ui,sans-serif" font-size="12" fill="#1f2328">TypeScript</text>
+  <text x="20" y="63" font-family="'Segoe UI',system-ui,sans-serif" font-size="12" fill="#1f2328">JavaScript</text>
   <rect x="150" y="52" width="300" height="12" rx="6" fill="#eaeef2"/>
-  <rect x="150" y="52" width="268.7" height="12" rx="6" fill="#6d4aff"/>
-  <text x="540" y="63" text-anchor="end" font-family="'Segoe UI',system-ui,sans-serif" font-size="12" fill="#6e7781">89.6%</text>
-  <text x="20" y="89" font-family="'Segoe UI',system-ui,sans-serif" font-size="12" fill="#1f2328">Python</text>
-  <rect x="150" y="78" width="300" height="12" rx="6" fill="#eaeef2"/>
-  <rect x="150" y="78" width="17.1" height="12" rx="6" fill="#0ea5e9"/>
-  <text x="540" y="89" text-anchor="end" font-family="'Segoe UI',system-ui,sans-serif" font-size="12" fill="#6e7781">5.7%</text>
-  <text x="20" y="115" font-family="'Segoe UI',system-ui,sans-serif" font-size="12" fill="#1f2328">HTML</text>
-  <rect x="150" y="104" width="300" height="12" rx="6" fill="#eaeef2"/>
-  <rect x="150" y="104" width="8.4" height="12" rx="6" fill="#10b981"/>
-  <text x="540" y="115" text-anchor="end" font-family="'Segoe UI',system-ui,sans-serif" font-size="12" fill="#6e7781">2.8%</text>
-  <text x="20" y="141" font-family="'Segoe UI',system-ui,sans-serif" font-size="12" fill="#1f2328">Shell</text>
-  <rect x="150" y="130" width="300" height="12" rx="6" fill="#eaeef2"/>
-  <rect x="150" y="130" width="5.8" height="12" rx="6" fill="#f59e0b"/>
-  <text x="540" y="141" text-anchor="end" font-family="'Segoe UI',system-ui,sans-serif" font-size="12" fill="#6e7781">1.9%</text>
+  <rect x="150" y="52" width="300.0" height="12" rx="6" fill="#6d4aff"/>
+  <text x="540" y="63" text-anchor="end" font-family="'Segoe UI',system-ui,sans-serif" font-size="12" fill="#6e7781">100.0%</text>
 </svg>

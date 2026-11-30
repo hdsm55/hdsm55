@@ -64,7 +64,7 @@
   <line x1="64" y1="330" x2="1136" y2="330" stroke="#d9dfe8"/>
   <line class="sweep" x1="64" y1="330" x2="1136" y2="330" stroke="url(#acc)" stroke-width="2" stroke-dasharray="80 160"/>
   <g direction="ltr">
-    <text x="72" y="384" text-anchor="start" font-family="'Segoe UI',Inter,system-ui,-apple-system,'Noto Sans Arabic','Noto Sans',sans-serif" font-size="34" font-weight="700" fill="#6d4aff">4,373</text>
+    <text x="72" y="384" text-anchor="start" font-family="'Segoe UI',Inter,system-ui,-apple-system,'Noto Sans Arabic','Noto Sans',sans-serif" font-size="34" font-weight="700" fill="#6d4aff">4,374</text>
     <text x="72" y="410" text-anchor="start" font-family="'Segoe UI',Inter,system-ui,-apple-system,'Noto Sans Arabic','Noto Sans',sans-serif" font-size="13" fill="#64748b" letter-spacing="0.4">contributions · last year</text>
     <text x="429.3333333333333" y="384" text-anchor="start" font-family="'Segoe UI',Inter,system-ui,-apple-system,'Noto Sans Arabic','Noto Sans',sans-serif" font-size="34" font-weight="700" fill="#0284c7">91</text>
     <text x="429.3333333333333" y="410" text-anchor="start" font-family="'Segoe UI',Inter,system-ui,-apple-system,'Noto Sans Arabic','Noto Sans',sans-serif" font-size="13" fill="#64748b" letter-spacing="0.4">merged pull requests</text>
